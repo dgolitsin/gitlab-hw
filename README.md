@@ -1,4 +1,4 @@
-# Домашнее задание к занятию "`ELK`" - `Голицын Дмитрий`
+# Домашнее задание к занятию "`Очереди RabbitMQ`" - `Голицын Дмитрий`
 
 
 ### Инструкция по выполнению домашнего задания
@@ -24,7 +24,7 @@
 
 ### Задание 1
 
-![ElasticSearch](./img/ES.jpg)
+![RabbitMQ](./img/rabbitMQ.jpg)
 
 
 
@@ -32,15 +32,18 @@
 
 ### Задание 2
 
-![Kibana](./img/kibana.jpg)
+![Hello](./img/queue-hello1.jpg)
+![Hello](./img/queue-hello2.jpg)
+![Consumer](./img/consumer.jpg)
 
 ---
 
 ### Задание 3
 
-![Nginx-Kibana](./img/nginx-logs.jpg)
-
-### Задание 4
-
-
-![Filebeat-Kibana](./img/filebeat-logs.jpg)
+![Cluster](./img/Cluster.jpg)
+![Cluster](./img/Cluster1.jpg)
+![Cluster](./img/Cluster2.jpg)
+![Policies](./img/Policies.jpg)
+![Messages](./img/msg1.jpg)
+![Messages](./img/msg2.jpg)
+![Consumer](./img/consumer2.jpg)
